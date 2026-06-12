@@ -1,0 +1,45 @@
+body{
+margin:0;
+background:#020805;
+color:white;
+font-family:Arial;
+}
+.app{
+min-height:100vh;
+padding:25px;
+background:radial-gradient(circle,#124526,#020805);
+}
+header{text-align:center}
+h1{color:#55ff88}
+.count,.today{
+background:#0b2418;
+padding:20px;
+border-radius:20px;
+margin:20px 0;
+}
+.filters{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin:20px 0;
+}
+select,input{
+padding:10px;
+background:#10291d;
+color:white;
+border:1px solid #55ff88;
+border-radius:10px;
+}
+.card{
+background:#091a12;
+padding:20px;
+margin:15px 0;
+border-radius:18px;
+border-left:8px solid;
+}
+.group{border-color:#258cff}
+.ko{border-color:#ffb000}
+.final{
+border-color:#ffd700;
+box-shadow:0 0 20px #ffd700;
+}
